@@ -1,0 +1,3 @@
+Git is a distributed version control system.  
+It helps developers track changes in source code.  
+Git allows collaboration by letting multiple people work on the same project efficiently.
